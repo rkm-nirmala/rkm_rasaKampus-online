@@ -1,0 +1,9 @@
+{
+  "categories": [
+    { "name": "Makanan Berat", "slug": "makanan-berat" },
+    { "name": "Makanan Ringan", "slug": "makanan-ringan" },
+    { "name": "Minuman", "slug": "minuman" }
+  ],
+  "canteens": [],
+  "menus": []
+}
