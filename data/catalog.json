@@ -1,9 +1,260 @@
 {
   "categories": [
-    { "name": "Makanan Berat", "slug": "makanan-berat" },
-    { "name": "Makanan Ringan", "slug": "makanan-ringan" },
-    { "name": "Minuman", "slug": "minuman" }
+    {
+      "name": "Makanan Berat",
+      "slug": "makanan-berat"
+    },
+    {
+      "name": "Minuman",
+      "slug": "minuman"
+    }
   ],
-  "canteens": [],
-  "menus": []
+  "canteens": [
+    {
+      "name": "KEDAI KD",
+      "slug": "kedai-kd",
+      "description": null,
+      "location": null,
+      "image_path": null
+    },
+    {
+      "name": "MENU POJOK BU SITI",
+      "slug": "menu-pojok-bu-siti",
+      "description": null,
+      "location": null,
+      "image_path": null
+    }
+  ],
+  "menus": [
+    {
+      "name": "Chken Katsu Sambel matah",
+      "slug": "kedai-kd-chken-katsu-sambel-matah",
+      "canteen_slug": "kedai-kd",
+      "category_slug": "makanan-berat",
+      "price": 15000,
+      "description": null,
+      "image_path": null,
+      "updated_at": null
+    },
+    {
+      "name": "Ayam Goreng Lengkuas",
+      "slug": "kedai-kd-ayam-goreng-lengkuas",
+      "canteen_slug": "kedai-kd",
+      "category_slug": "makanan-berat",
+      "price": 15000,
+      "description": null,
+      "image_path": null,
+      "updated_at": null
+    },
+    {
+      "name": "Nasi Telor",
+      "slug": "kedai-kd-nasi-telor",
+      "canteen_slug": "kedai-kd",
+      "category_slug": "makanan-berat",
+      "price": 9000,
+      "description": null,
+      "image_path": null,
+      "updated_at": null
+    },
+    {
+      "name": "Soto Ayam",
+      "slug": "kedai-kd-soto-ayam",
+      "canteen_slug": "kedai-kd",
+      "category_slug": "makanan-berat",
+      "price": 9000,
+      "description": null,
+      "image_path": null,
+      "updated_at": null
+    },
+    {
+      "name": "Nasi Gila Ori",
+      "slug": "kedai-kd-nasi-gila-ori",
+      "canteen_slug": "kedai-kd",
+      "category_slug": "makanan-berat",
+      "price": 10000,
+      "description": null,
+      "image_path": null,
+      "updated_at": null
+    },
+    {
+      "name": "Nasi Gila Topping",
+      "slug": "kedai-kd-nasi-gila-topping",
+      "canteen_slug": "kedai-kd",
+      "category_slug": "makanan-berat",
+      "price": 12000,
+      "description": null,
+      "image_path": null,
+      "updated_at": null
+    },
+    {
+      "name": "Mie Rebus/ Goreng Telor",
+      "slug": "kedai-kd-mie-rebus-goreng-telor",
+      "canteen_slug": "kedai-kd",
+      "category_slug": "makanan-berat",
+      "price": 10000,
+      "description": null,
+      "image_path": null,
+      "updated_at": null
+    },
+    {
+      "name": "Mie Rebus/ Goreng Ori",
+      "slug": "kedai-kd-mie-rebus-goreng-ori",
+      "canteen_slug": "kedai-kd",
+      "category_slug": "makanan-berat",
+      "price": 8000,
+      "description": null,
+      "image_path": null,
+      "updated_at": null
+    },
+    {
+      "name": "Nasi Goreng Telor Ceplok",
+      "slug": "kedai-kd-nasi-goreng-telor-ceplok",
+      "canteen_slug": "kedai-kd",
+      "category_slug": "makanan-berat",
+      "price": 12000,
+      "description": null,
+      "image_path": null,
+      "updated_at": null
+    },
+    {
+      "name": "Nasi Goreng Ori",
+      "slug": "kedai-kd-nasi-goreng-ori",
+      "canteen_slug": "kedai-kd",
+      "category_slug": "makanan-berat",
+      "price": 10000,
+      "description": null,
+      "image_path": null,
+      "updated_at": null
+    },
+    {
+      "name": "Nasi Goreng Mata Sapi",
+      "slug": "menu-pojok-bu-siti-nasi-goreng-mata-sapi",
+      "canteen_slug": "menu-pojok-bu-siti",
+      "category_slug": "makanan-berat",
+      "price": 10000,
+      "description": null,
+      "image_path": null,
+      "updated_at": null
+    },
+    {
+      "name": "Nasi Telor Geprek",
+      "slug": "menu-pojok-bu-siti-nasi-telor-geprek",
+      "canteen_slug": "menu-pojok-bu-siti",
+      "category_slug": "makanan-berat",
+      "price": 10000,
+      "description": null,
+      "image_path": null,
+      "updated_at": null
+    },
+    {
+      "name": "Nasi Telor Geprek Lada Hitam",
+      "slug": "menu-pojok-bu-siti-nasi-telor-geprek-lada-hitam",
+      "canteen_slug": "menu-pojok-bu-siti",
+      "category_slug": "makanan-berat",
+      "price": 10000,
+      "description": null,
+      "image_path": null,
+      "updated_at": null
+    },
+    {
+      "name": "Cireng Kuah Creamy",
+      "slug": "menu-pojok-bu-siti-cireng-kuah-creamy",
+      "canteen_slug": "menu-pojok-bu-siti",
+      "category_slug": "makanan-berat",
+      "price": 10000,
+      "description": null,
+      "image_path": null,
+      "updated_at": null
+    },
+    {
+      "name": "Mie Kuah Creamy",
+      "slug": "menu-pojok-bu-siti-mie-kuah-creamy",
+      "canteen_slug": "menu-pojok-bu-siti",
+      "category_slug": "makanan-berat",
+      "price": 10000,
+      "description": null,
+      "image_path": null,
+      "updated_at": null
+    },
+    {
+      "name": "Nasi Hemat",
+      "slug": "menu-pojok-bu-siti-nasi-hemat",
+      "canteen_slug": "menu-pojok-bu-siti",
+      "category_slug": "makanan-berat",
+      "price": 6000,
+      "description": null,
+      "image_path": null,
+      "updated_at": null
+    },
+    {
+      "name": "Es Teh/ Panas",
+      "slug": "menu-pojok-bu-siti-es-teh-panas",
+      "canteen_slug": "menu-pojok-bu-siti",
+      "category_slug": "minuman",
+      "price": 3000,
+      "description": null,
+      "image_path": null,
+      "updated_at": null
+    },
+    {
+      "name": "Kopi Hitam/ Es",
+      "slug": "menu-pojok-bu-siti-kopi-hitam-es",
+      "canteen_slug": "menu-pojok-bu-siti",
+      "category_slug": "minuman",
+      "price": 5000,
+      "description": null,
+      "image_path": null,
+      "updated_at": null
+    },
+    {
+      "name": "Es Kopi Gula Aren",
+      "slug": "menu-pojok-bu-siti-es-kopi-gula-aren",
+      "canteen_slug": "menu-pojok-bu-siti",
+      "category_slug": "minuman",
+      "price": 5000,
+      "description": null,
+      "image_path": null,
+      "updated_at": null
+    },
+    {
+      "name": "Es Jeruk/ Panas",
+      "slug": "menu-pojok-bu-siti-es-jeruk-panas",
+      "canteen_slug": "menu-pojok-bu-siti",
+      "category_slug": "minuman",
+      "price": 5000,
+      "description": null,
+      "image_path": null,
+      "updated_at": null
+    },
+    {
+      "name": "Es Tape Ketan",
+      "slug": "menu-pojok-bu-siti-es-tape-ketan",
+      "canteen_slug": "menu-pojok-bu-siti",
+      "category_slug": "minuman",
+      "price": 5000,
+      "description": null,
+      "image_path": null,
+      "updated_at": null
+    },
+    {
+      "name": "Es Matcha",
+      "slug": "menu-pojok-bu-siti-es-matcha",
+      "canteen_slug": "menu-pojok-bu-siti",
+      "category_slug": "minuman",
+      "price": 5000,
+      "description": null,
+      "image_path": null,
+      "updated_at": null
+    },
+    {
+      "name": "Es Coklat",
+      "slug": "menu-pojok-bu-siti-es-coklat",
+      "canteen_slug": "menu-pojok-bu-siti",
+      "category_slug": "minuman",
+      "price": 5000,
+      "description": null,
+      "image_path": null,
+      "updated_at": null
+    }
+  ]
 }
