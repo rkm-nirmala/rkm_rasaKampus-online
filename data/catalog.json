@@ -15,14 +15,16 @@
       "slug": "kedai-kd",
       "description": null,
       "location": null,
-      "image_path": null
+      "image_path": null,
+      "whatsapp_phone": "6287884281323"
     },
     {
-      "name": "MENU POJOK BU SITI",
+      "name": "KEDAI POJOK BU SITI",
       "slug": "menu-pojok-bu-siti",
       "description": null,
       "location": null,
-      "image_path": null
+      "image_path": null,
+      "whatsapp_phone": "628994442478"
     }
   ],
   "menus": [
