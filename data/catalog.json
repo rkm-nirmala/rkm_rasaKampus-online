@@ -5,12 +5,12 @@
       "slug": "makanan-berat"
     },
     {
-      "name": "Minuman",
-      "slug": "minuman"
-    },
-    {
       "name": "Makanan Ringan",
       "slug": "makanan-ringan"
+    },
+    {
+      "name": "Minuman",
+      "slug": "minuman"
     }
   ],
   "canteens": [
@@ -271,191 +271,71 @@
       "updated_at": null
     },
     {
-      "name": "Nasi telor 10k",
-      "slug": "wali-kantin-purbalingga-nasi-telor-10k",
-      "canteen_slug": "wali-kantin-purbalingga",
-      "category_slug": "makanan-berat",
-      "price": 10000,
-      "description": null,
-      "image_path": null,
-      "updated_at": null
-    },
-    {
-      "name": "Nasi bakar 6k",
-      "slug": "wali-kantin-purbalingga-nasi-bakar-6k",
-      "canteen_slug": "wali-kantin-purbalingga",
-      "category_slug": "makanan-berat",
-      "price": 6000,
-      "description": null,
-      "image_path": null,
-      "updated_at": null
-    },
-    {
-      "name": "Nasi kulit 6k",
-      "slug": "wali-kantin-purbalingga-nasi-kulit-6k",
-      "canteen_slug": "wali-kantin-purbalingga",
-      "category_slug": "makanan-berat",
-      "price": 6000,
-      "description": null,
-      "image_path": null,
-      "updated_at": null
-    },
-    {
-      "name": "Salad 6k",
-      "slug": "wali-kantin-purbalingga-salad-6k",
-      "canteen_slug": "wali-kantin-purbalingga",
-      "category_slug": "makanan-berat",
-      "price": 6000,
-      "description": null,
-      "image_path": null,
-      "updated_at": null
-    },
-    {
-      "name": "Sticy MANGO 6k",
-      "slug": "wali-kantin-purbalingga-sticy-mango-6k",
-      "canteen_slug": "wali-kantin-purbalingga",
-      "category_slug": "makanan-berat",
-      "price": 6000,
-      "description": null,
-      "image_path": null,
-      "updated_at": null
-    },
-    {
-      "name": "Kampel",
-      "slug": "wali-kantin-purbalingga-kampel",
-      "canteen_slug": "wali-kantin-purbalingga",
-      "category_slug": "makanan-berat",
-      "price": 0,
-      "description": null,
-      "image_path": null,
-      "updated_at": null
-    },
-    {
-      "name": "Cireng",
-      "slug": "wali-kantin-purbalingga-cireng",
-      "canteen_slug": "wali-kantin-purbalingga",
-      "category_slug": "makanan-berat",
-      "price": 0,
-      "description": null,
-      "image_path": null,
-      "updated_at": null
-    },
-    {
-      "name": "Kupat Tahu",
-      "slug": "wali-kantin-purbalingga-kupat-tahu",
-      "canteen_slug": "wali-kantin-purbalingga",
-      "category_slug": "makanan-berat",
-      "price": 0,
-      "description": null,
-      "image_path": null,
-      "updated_at": null
-    },
-    {
-      "name": "Pecel",
-      "slug": "wali-kantin-purbalingga-pecel",
-      "canteen_slug": "wali-kantin-purbalingga",
-      "category_slug": "makanan-berat",
-      "price": 0,
-      "description": null,
-      "image_path": null,
-      "updated_at": null
-    },
-    {
-      "name": "Spagetti",
-      "slug": "wali-kantin-purbalingga-spagetti",
-      "canteen_slug": "wali-kantin-purbalingga",
-      "category_slug": "makanan-berat",
-      "price": 10000,
-      "description": "Spagetikatsu 10k",
-      "image_path": null,
-      "updated_at": null
-    },
-    {
-      "name": "Bakso Aci",
-      "slug": "wali-kantin-purbalingga-bakso-aci",
-      "canteen_slug": "wali-kantin-purbalingga",
-      "category_slug": "makanan-berat",
-      "price": 0,
-      "description": null,
-      "image_path": null,
-      "updated_at": null
-    },
-    {
-      "name": "Mie Ayam",
-      "slug": "wali-kantin-purbalingga-mie-ayam",
-      "canteen_slug": "wali-kantin-purbalingga",
-      "category_slug": "makanan-berat",
-      "price": 0,
-      "description": null,
-      "image_path": null,
-      "updated_at": null
-    },
-    {
-      "name": "Wonton Chili Oil",
-      "slug": "wali-kantin-purbalingga-wonton-chili-oil",
-      "canteen_slug": "wali-kantin-purbalingga",
-      "category_slug": "makanan-berat",
-      "price": 10000,
-      "description": "Mi/Wonton 10k",
-      "image_path": null,
-      "updated_at": null
-    },
-    {
-      "name": "Sup Wonton",
-      "slug": "wali-kantin-purbalingga-sup-wonton",
-      "canteen_slug": "wali-kantin-purbalingga",
-      "category_slug": "makanan-berat",
-      "price": 10000,
-      "description": null,
-      "image_path": null,
-      "updated_at": null
-    },
-    {
-      "name": "Mie Wonton Chili Oil",
-      "slug": "wali-kantin-purbalingga-mie-wonton-chili-oil",
-      "canteen_slug": "wali-kantin-purbalingga",
-      "category_slug": "makanan-berat",
-      "price": 10000,
-      "description": null,
-      "image_path": null,
-      "updated_at": null
-    },
-    {
-      "name": "Rice Bowl",
-      "slug": "wali-kantin-purbalingga-rice-bowl",
+      "name": "Nasgor",
+      "slug": "wali-kantin-purbalingga-nasgor",
       "canteen_slug": "wali-kantin-purbalingga",
       "category_slug": "makanan-berat",
       "price": 7000,
-      "description": "Ricebowl 7k",
-      "image_path": null,
-      "updated_at": null
-    },
-    {
-      "name": "Nasi Goreng",
-      "slug": "wali-kantin-purbalingga-nasi-goreng",
-      "canteen_slug": "wali-kantin-purbalingga",
-      "category_slug": "makanan-berat",
-      "price": 7000,
-      "description": "Nasgor 7k",
+      "description": null,
       "image_path": "images/menu/wali-kantin-purbalingga-nasi-goreng.svg",
       "updated_at": null
     },
     {
-      "name": "Paket Nasi Ayam Geprek",
-      "slug": "wali-kantin-purbalingga-paket-nasi-ayam-geprek",
+      "name": "Ricebowl",
+      "slug": "wali-kantin-purbalingga-ricebowl",
       "canteen_slug": "wali-kantin-purbalingga",
       "category_slug": "makanan-berat",
-      "price": 13000,
-      "description": "Ayam geprek/kremes 13k",
+      "price": 7000,
+      "description": null,
       "image_path": null,
       "updated_at": null
     },
     {
-      "name": "Paket Nasi Ayam Kremes",
-      "slug": "wali-kantin-purbalingga-paket-nasi-ayam-kremes",
+      "name": "Nasi Telor",
+      "slug": "wali-kantin-purbalingga-nasi-telor",
+      "canteen_slug": "wali-kantin-purbalingga",
+      "category_slug": "makanan-berat",
+      "price": 10000,
+      "description": null,
+      "image_path": null,
+      "updated_at": null
+    },
+    {
+      "name": "Nasi Bakar",
+      "slug": "wali-kantin-purbalingga-nasi-bakar",
+      "canteen_slug": "wali-kantin-purbalingga",
+      "category_slug": "makanan-berat",
+      "price": 6000,
+      "description": null,
+      "image_path": null,
+      "updated_at": null
+    },
+    {
+      "name": "Nasi Kulit",
+      "slug": "wali-kantin-purbalingga-nasi-kulit",
+      "canteen_slug": "wali-kantin-purbalingga",
+      "category_slug": "makanan-berat",
+      "price": 6000,
+      "description": null,
+      "image_path": null,
+      "updated_at": null
+    },
+    {
+      "name": "Ayam Geprek/Kremes",
+      "slug": "wali-kantin-purbalingga-ayam-geprek-kremes",
       "canteen_slug": "wali-kantin-purbalingga",
       "category_slug": "makanan-berat",
       "price": 13000,
+      "description": null,
+      "image_path": null,
+      "updated_at": null
+    },
+    {
+      "name": "Mi/Wonton",
+      "slug": "wali-kantin-purbalingga-mi-wonton",
+      "canteen_slug": "wali-kantin-purbalingga",
+      "category_slug": "makanan-berat",
+      "price": 10000,
       "description": null,
       "image_path": null,
       "updated_at": null
@@ -466,56 +346,146 @@
       "canteen_slug": "wali-kantin-purbalingga",
       "category_slug": "makanan-berat",
       "price": 7500,
-      "description": "Kimbab 7.5k",
+      "description": null,
       "image_path": null,
       "updated_at": null
     },
     {
-      "name": "Jajanan Pasar",
-      "slug": "wali-kantin-purbalingga-jajanan-pasar",
+      "name": "Spagetikatsu",
+      "slug": "wali-kantin-purbalingga-spagetikatsu",
+      "canteen_slug": "wali-kantin-purbalingga",
+      "category_slug": "makanan-berat",
+      "price": 10000,
+      "description": null,
+      "image_path": null,
+      "updated_at": null
+    },
+    {
+      "name": "Salad",
+      "slug": "wali-kantin-purbalingga-salad",
       "canteen_slug": "wali-kantin-purbalingga",
       "category_slug": "makanan-ringan",
-      "price": 0,
+      "price": 6000,
       "description": null,
       "image_path": null,
       "updated_at": null
     },
     {
-      "name": "Es Teh",
-      "slug": "wali-kantin-purbalingga-es-teh",
+      "name": "Sticy Mango",
+      "slug": "wali-kantin-purbalingga-sticy-mango",
       "canteen_slug": "wali-kantin-purbalingga",
-      "category_slug": "minuman",
-      "price": 0,
+      "category_slug": "makanan-ringan",
+      "price": 6000,
       "description": null,
       "image_path": null,
       "updated_at": null
     },
     {
-      "name": "Es Kopi",
-      "slug": "wali-kantin-purbalingga-es-kopi",
+      "name": "Klepon",
+      "slug": "wali-kantin-purbalingga-klepon",
       "canteen_slug": "wali-kantin-purbalingga",
-      "category_slug": "minuman",
-      "price": 0,
+      "category_slug": "makanan-ringan",
+      "price": 2000,
       "description": null,
       "image_path": null,
       "updated_at": null
     },
     {
-      "name": "Es Nutrisari",
-      "slug": "wali-kantin-purbalingga-es-nutrisari",
+      "name": "Tahu Bakso",
+      "slug": "wali-kantin-purbalingga-tahu-bakso",
       "canteen_slug": "wali-kantin-purbalingga",
-      "category_slug": "minuman",
-      "price": 0,
+      "category_slug": "makanan-ringan",
+      "price": 2500,
       "description": null,
       "image_path": null,
       "updated_at": null
     },
     {
-      "name": "Es Hilo",
-      "slug": "wali-kantin-purbalingga-es-hilo",
+      "name": "Sosis Solo",
+      "slug": "wali-kantin-purbalingga-sosis-solo",
       "canteen_slug": "wali-kantin-purbalingga",
-      "category_slug": "minuman",
-      "price": 0,
+      "category_slug": "makanan-ringan",
+      "price": 2500,
+      "description": null,
+      "image_path": null,
+      "updated_at": null
+    },
+    {
+      "name": "Pastel",
+      "slug": "wali-kantin-purbalingga-pastel",
+      "canteen_slug": "wali-kantin-purbalingga",
+      "category_slug": "makanan-ringan",
+      "price": 3000,
+      "description": null,
+      "image_path": null,
+      "updated_at": null
+    },
+    {
+      "name": "Gabin",
+      "slug": "wali-kantin-purbalingga-gabin",
+      "canteen_slug": "wali-kantin-purbalingga",
+      "category_slug": "makanan-ringan",
+      "price": 2500,
+      "description": null,
+      "image_path": null,
+      "updated_at": null
+    },
+    {
+      "name": "Risol Mayo",
+      "slug": "wali-kantin-purbalingga-risol-mayo",
+      "canteen_slug": "wali-kantin-purbalingga",
+      "category_slug": "makanan-ringan",
+      "price": 3000,
+      "description": null,
+      "image_path": null,
+      "updated_at": null
+    },
+    {
+      "name": "Risol Saosmayo",
+      "slug": "wali-kantin-purbalingga-risol-saosmayo",
+      "canteen_slug": "wali-kantin-purbalingga",
+      "category_slug": "makanan-ringan",
+      "price": 4000,
+      "description": null,
+      "image_path": null,
+      "updated_at": null
+    },
+    {
+      "name": "Pastry",
+      "slug": "wali-kantin-purbalingga-pastry",
+      "canteen_slug": "wali-kantin-purbalingga",
+      "category_slug": "makanan-ringan",
+      "price": 3500,
+      "description": null,
+      "image_path": null,
+      "updated_at": null
+    },
+    {
+      "name": "Bolu Kukus",
+      "slug": "wali-kantin-purbalingga-bolu-kukus",
+      "canteen_slug": "wali-kantin-purbalingga",
+      "category_slug": "makanan-ringan",
+      "price": 3000,
+      "description": null,
+      "image_path": null,
+      "updated_at": null
+    },
+    {
+      "name": "Putu Ayu",
+      "slug": "wali-kantin-purbalingga-putu-ayu",
+      "canteen_slug": "wali-kantin-purbalingga",
+      "category_slug": "makanan-ringan",
+      "price": 3000,
+      "description": null,
+      "image_path": null,
+      "updated_at": null
+    },
+    {
+      "name": "Piscok Lumer",
+      "slug": "wali-kantin-purbalingga-piscok-lumer",
+      "canteen_slug": "wali-kantin-purbalingga",
+      "category_slug": "makanan-ringan",
+      "price": 3000,
       "description": null,
       "image_path": null,
       "updated_at": null
