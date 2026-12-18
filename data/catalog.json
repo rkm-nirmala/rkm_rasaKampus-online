@@ -35,7 +35,7 @@
       "slug": "wali-kantin-purbalingga",
       "description": null,
       "location": null,
-      "image_path": null,
+      "image_path": "images/canteen/wali-kantin-purbalingga.svg",
       "whatsapp_phone": null
     }
   ],
@@ -97,7 +97,7 @@
       "category_slug": "makanan-berat",
       "price": 12000,
       "description": null,
-      "image_path": null,
+      "image_path": "images/menu/kedai-kd-nasi-gila-topping.svg",
       "updated_at": null
     },
     {
@@ -197,7 +197,7 @@
       "category_slug": "makanan-berat",
       "price": 6000,
       "description": null,
-      "image_path": null,
+      "image_path": "images/menu/menu-pojok-bu-siti-nasi-hemat.svg",
       "updated_at": null
     },
     {
@@ -287,7 +287,7 @@
       "category_slug": "makanan-berat",
       "price": 7000,
       "description": null,
-      "image_path": null,
+      "image_path": "images/menu/wali-kantin-purbalingga-ricebowl.svg",
       "updated_at": null
     },
     {
@@ -297,7 +297,7 @@
       "category_slug": "makanan-berat",
       "price": 10000,
       "description": null,
-      "image_path": null,
+      "image_path": "images/menu/wali-kantin-purbalingga-nasi-telor.svg",
       "updated_at": null
     },
     {
@@ -307,7 +307,7 @@
       "category_slug": "makanan-berat",
       "price": 6000,
       "description": null,
-      "image_path": null,
+      "image_path": "images/menu/wali-kantin-purbalingga-nasi-bakar.svg",
       "updated_at": null
     },
     {
@@ -317,7 +317,7 @@
       "category_slug": "makanan-berat",
       "price": 6000,
       "description": null,
-      "image_path": null,
+      "image_path": "images/menu/wali-kantin-purbalingga-nasi-kulit.svg",
       "updated_at": null
     },
     {
@@ -327,7 +327,7 @@
       "category_slug": "makanan-berat",
       "price": 13000,
       "description": null,
-      "image_path": null,
+      "image_path": "images/menu/wali-kantin-purbalingga-ayam-geprek-kremes.svg",
       "updated_at": null
     },
     {
@@ -337,7 +337,7 @@
       "category_slug": "makanan-berat",
       "price": 10000,
       "description": null,
-      "image_path": null,
+      "image_path": "images/menu/wali-kantin-purbalingga-mi-wonton.svg",
       "updated_at": null
     },
     {
@@ -347,7 +347,7 @@
       "category_slug": "makanan-berat",
       "price": 7500,
       "description": null,
-      "image_path": null,
+      "image_path": "images/menu/wali-kantin-purbalingga-kimbab.svg",
       "updated_at": null
     },
     {
@@ -357,7 +357,7 @@
       "category_slug": "makanan-berat",
       "price": 10000,
       "description": null,
-      "image_path": null,
+      "image_path": "images/menu/wali-kantin-purbalingga-spagetikatsu.svg",
       "updated_at": null
     },
     {
@@ -367,7 +367,7 @@
       "category_slug": "makanan-ringan",
       "price": 6000,
       "description": null,
-      "image_path": null,
+      "image_path": "images/menu/wali-kantin-purbalingga-salad.svg",
       "updated_at": null
     },
     {
@@ -377,7 +377,7 @@
       "category_slug": "makanan-ringan",
       "price": 6000,
       "description": null,
-      "image_path": null,
+      "image_path": "images/menu/wali-kantin-purbalingga-sticy-mango.svg",
       "updated_at": null
     },
     {
@@ -387,7 +387,7 @@
       "category_slug": "makanan-ringan",
       "price": 2000,
       "description": null,
-      "image_path": null,
+      "image_path": "images/menu/wali-kantin-purbalingga-klepon.svg",
       "updated_at": null
     },
     {
@@ -397,7 +397,7 @@
       "category_slug": "makanan-ringan",
       "price": 2500,
       "description": null,
-      "image_path": null,
+      "image_path": "images/menu/wali-kantin-purbalingga-tahu-bakso.svg",
       "updated_at": null
     },
     {
@@ -407,7 +407,7 @@
       "category_slug": "makanan-ringan",
       "price": 2500,
       "description": null,
-      "image_path": null,
+      "image_path": "images/menu/wali-kantin-purbalingga-sosis-solo.svg",
       "updated_at": null
     },
     {
@@ -417,7 +417,7 @@
       "category_slug": "makanan-ringan",
       "price": 3000,
       "description": null,
-      "image_path": null,
+      "image_path": "images/menu/wali-kantin-purbalingga-pastel.svg",
       "updated_at": null
     },
     {
@@ -427,7 +427,7 @@
       "category_slug": "makanan-ringan",
       "price": 2500,
       "description": null,
-      "image_path": null,
+      "image_path": "images/menu/wali-kantin-purbalingga-gabin.svg",
       "updated_at": null
     },
     {
@@ -437,7 +437,7 @@
       "category_slug": "makanan-ringan",
       "price": 3000,
       "description": null,
-      "image_path": null,
+      "image_path": "images/menu/wali-kantin-purbalingga-risol-mayo.svg",
       "updated_at": null
     },
     {
@@ -447,7 +447,7 @@
       "category_slug": "makanan-ringan",
       "price": 4000,
       "description": null,
-      "image_path": null,
+      "image_path": "images/menu/wali-kantin-purbalingga-risol-saosmayo.svg",
       "updated_at": null
     },
     {
@@ -457,7 +457,7 @@
       "category_slug": "makanan-ringan",
       "price": 3500,
       "description": null,
-      "image_path": null,
+      "image_path": "images/menu/wali-kantin-purbalingga-pastry.svg",
       "updated_at": null
     },
     {
@@ -467,7 +467,7 @@
       "category_slug": "makanan-ringan",
       "price": 3000,
       "description": null,
-      "image_path": null,
+      "image_path": "images/menu/wali-kantin-purbalingga-bolu-kukus.svg",
       "updated_at": null
     },
     {
@@ -477,7 +477,7 @@
       "category_slug": "makanan-ringan",
       "price": 3000,
       "description": null,
-      "image_path": null,
+      "image_path": "images/menu/wali-kantin-purbalingga-putu-ayu.svg",
       "updated_at": null
     },
     {
@@ -487,7 +487,7 @@
       "category_slug": "makanan-ringan",
       "price": 3000,
       "description": null,
-      "image_path": null,
+      "image_path": "images/menu/wali-kantin-purbalingga-piscok-lumer.svg",
       "updated_at": null
     }
   ]
